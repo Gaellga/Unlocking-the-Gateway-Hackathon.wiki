@@ -11,7 +11,7 @@
 
 Citizen / Consumer / Business people : Be sure that your project is **modular enough** in order to fit all types of persona
 
-:1st_place_medal: **IN BOTH CASES :** someone who already visited other pages (not someone who comes directly to report)
+**IN EACH CASE :** someone who already visited other pages (not someone who comes directly to report)
 
 ##  :+1: Killer Ideas:
 - our tool gives a fast service (only a few steps)
