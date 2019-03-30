@@ -4,15 +4,12 @@
 - Mobile : **responsive**
 - One issue **OR** the other
 - Techno agnostic (don't explain the techno)
-- Citizen / Consumer / Business people : Be sure that your project is **modular enough** in order to fit all types of persona
 - a neutral icon to report obstacles that don't fit any category
 - a textual zone in each icon/category if the user wants to be more specific
 
 ## The Persona:
 
-- Citizens
-**OR** 
-- People who want to do business
+Citizen / Consumer / Business people : Be sure that your project is **modular enough** in order to fit all types of persona
 
 :1st_place_medal: **IN BOTH CASES :** someone who already visited other pages (not someone who comes directly to report)
 
