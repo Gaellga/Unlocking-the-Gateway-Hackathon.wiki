@@ -18,7 +18,8 @@
 
 ##  :+1: Killer Ideas:
 - our tool gives a fast service (only a few steps)
-- the automation from the tool (via the user's browsing)
+- our tool is automatic (via the user's browsing)
+- our tool invites the user to report obstacles "l'air de rien" (almost on a passive way)
 
 ##  :-1: Tricky parts:
 - The place of our tool's icon (discreet but efficient)
